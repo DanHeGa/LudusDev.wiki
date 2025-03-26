@@ -10,8 +10,5 @@ Somos una empresa de consultoría dedicada a la transformación digital y el fom
 * Regina Martínez Vázquez - A01385455 
 
 ### 
-![Imagen del CV](https://drive.google.com/uc?export=view&id=1A2B3C4D5E6F7G8H9I0J)
-
-
-
+<img src="https://github.com/user-attachments/assets/2a200570-35a9-4fed-a9ff-9197b7a7b833" alt="Imagen del CV" width="450">
 
