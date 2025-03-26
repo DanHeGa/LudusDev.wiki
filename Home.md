@@ -1,6 +1,8 @@
 
 Somos una empresa de consultoría dedicada a la transformación digital y el fomento del aprendizaje y la innovación.
 
+Building the Future, Playing with Passion
+
 ## Developer Team
 * Lucio Emmanuel Collins Ramírez - A01285888
 * Gladys Noemi Pérez Ramírez - A00839182
