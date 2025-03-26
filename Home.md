@@ -6,7 +6,7 @@ Somos una empresa de consultoría dedicada a la transformación digital y el fom
 Building the Future, Playing with Passion
 
 ## Developer Team
-* Lucio Emmanuel Collins Ramírez - A01285888
+* *Front-End Dev*: Lucio Emmanuel Collins Ramírez - A01285888
 * Gladys Noemi Pérez Ramírez - A00839182
 * Daniela Herrera García - A00838702
 * Angela Lizeth Aguirre Zúñiga - A01286354
