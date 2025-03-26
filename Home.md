@@ -11,5 +11,6 @@ Somos una empresa de consultoría dedicada a la transformación digital y el fom
 
 ### 
 <img src="https://github.com/user-attachments/assets/2a200570-35a9-4fed-a9ff-9197b7a7b833" alt="Imagen del CV" width="450">
-![C V Gladys docx (1)_page-0001](https://github.com/user-attachments/assets/09f5c047-2485-47d4-b7ce-4ba29a5a34ee)
+<img src="https://github.com/user-attachments/assets/09f5c047-2485-47d4-b7ce-4ba29a5a34ee" alt="Imagen del CV" width="450">
+
 
