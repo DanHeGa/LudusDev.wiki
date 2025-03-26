@@ -1,4 +1,3 @@
-# ¡Bienvenido a la Wiki de LudusDev! 
 
 Somos una empresa de consultoría dedicada a la transformación digital y el fomento del aprendizaje y la innovación.
 
@@ -13,3 +12,4 @@ Somos una empresa de consultoría dedicada a la transformación digital y el fom
 <img src="https://github.com/user-attachments/assets/2a200570-35a9-4fed-a9ff-9197b7a7b833" alt="Imagen del CV" width="450">
 <img src="https://github.com/user-attachments/assets/09f5c047-2485-47d4-b7ce-4ba29a5a34ee" alt="Imagen del CV" width="450">
 <img src="https://github.com/user-attachments/assets/1392f593-5a8d-4037-9b7e-c574c9b07697" alt="Imagen del CV" width="450">
+<img src="https://github.com/user-attachments/assets/cfce1cad-df95-483f-95c5-3cec4d550d63" alt="Imagen del CV" width="450">
