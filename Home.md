@@ -1,4 +1,6 @@
 
+<img src="https://github.com/user-attachments/assets/fc14d198-505e-441c-95b5-728bef4328c2" alt="Imagen del CV" width="450">
+
 Somos una empresa de consultoría dedicada a la transformación digital y el fomento del aprendizaje y la innovación.
 
 Building the Future, Playing with Passion
