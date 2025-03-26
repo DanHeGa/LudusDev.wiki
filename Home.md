@@ -7,10 +7,10 @@ Building the Future, Playing with Passion
 
 ## Developer Team
 * Front-End Dev Lucio Emmanuel Collins Ramírez - A01285888
-* Gladys Noemi Pérez Ramírez - A00839182
-* Daniela Herrera García - A00838702
-* Angela Lizeth Aguirre Zúñiga - A01286354
-* Regina Martínez Vázquez - A01385455 
+* Front-End Gladys Noemi Pérez Ramírez - A00839182
+* Back-End Daniela Herrera García - A00838702
+* DataBase Angela Lizeth Aguirre Zúñiga - A01286354
+* Unity developer Regina Martínez Vázquez - A01385455 
 
 ### 
 <img src="https://github.com/user-attachments/assets/2a200570-35a9-4fed-a9ff-9197b7a7b833" alt="Imagen del CV" width="450">
